@@ -3,7 +3,7 @@ import React from 'react'
 const Hai = () => {
   return (
     <div>
-      Hello
+      How are you
     </div>
   )
 }
